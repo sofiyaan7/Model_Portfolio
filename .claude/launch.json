@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ar-mp-dash",
+      "runtimeExecutable": "/home/sofiyaan/Desktop/AR_MP_Dash/app/dev.sh",
+      "runtimeArgs": [],
+      "port": 5173
+    }
+  ]
+}
